@@ -16,7 +16,7 @@ window.HR = {
       ],
       tools:["Upwork","Lead sourcing","Proposals"] },
 
-    { id:"yota", org:"Elevation AI Solutions", role:"LinkedIn Growth & Outreach", where:"Remote, for a client in Lakeland, US", start:"2026-07", end:null,
+    { id:"yota", org:"Elevation AI Solutions", role:"LinkedIn Growth & Outreach", where:"USA", start:"2026-07", end:null,
       line:"Inbound and outbound LinkedIn for Yota James, an AI consultant.",
       points:[
         "Run Yota James's LinkedIn end to end: I write and design her posts, comment in her niche and message prospects on her behalf.",
@@ -26,7 +26,7 @@ window.HR = {
       ],
       tools:["Sales Navigator","LinkedIn","Cold email","Content"] },
 
-    { id:"asaan", org:"Asaan AI", role:"Go-To-Market Associate", where:"Milwaukee, WI (remote)", start:"2026-01", end:"2026-03",
+    { id:"asaan", org:"Asaan AI", role:"Go-To-Market Associate", where:"Milwaukee, WI", start:"2026-01", end:"2026-03",
       line:"Go-to-market for four regulated verticals, with the busywork automated.",
       points:[
         "Defined buyer profiles, outreach sequences and messaging for 4 verticals: legal, healthcare, edtech and fintech.",
@@ -35,7 +35,7 @@ window.HR = {
       ],
       tools:["n8n","GoHighLevel","SEO","GEO"] },
 
-    { id:"powerhouse", org:"Powerhouse", role:"Business Development Associate", where:"US-based (remote)", start:"2024-06", end:"2025-12",
+    { id:"powerhouse", org:"Powerhouse", role:"Business Development Associate", where:"USA", start:"2024-06", end:"2025-12",
       line:"Turned raw prospect data into a qualified sales pipeline.",
       points:[
         "Sourced and enriched B2B leads with Apollo and Salesforce, turning raw prospect data into sales-ready opportunities.",
@@ -44,7 +44,7 @@ window.HR = {
       ],
       tools:["Apollo","Salesforce","CRM"] },
 
-    { id:"maped", org:"MAPED_PK", role:"Social Media & Meta Ads", where:"Lahore (freelance)", start:"2025-07", end:"2025-12",
+    { id:"maped", org:"MAPED_PK", role:"Social Media & Meta Ads", where:"Lahore", start:"2025-07", end:"2025-12",
       line:"Content, social profiles and Meta ads for an education consultancy.",
       points:[
         "Created content and managed the consultancy's social profiles.",
