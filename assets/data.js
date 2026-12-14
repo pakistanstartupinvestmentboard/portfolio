@@ -3,7 +3,7 @@ window.HR = {
   email: "huzaifurrehman123@gmail.com",
   phone: "+92 324 8451679",
   whatsapp: "https://wa.me/923248451679?text=" + encodeURIComponent("Hi Huzaif, I came across your portfolio and would like to talk."),
-  linkedin: "https://www.linkedin.com/in/huzaif-ur-rehman-633692287",
+  linkedin: "https://www.linkedin.com/in/huzaif-ur-rehman-62290b452",
 
   roles: [
     { id:"coral", org:"Coral Reef", role:"Operations Consultant", where:"Lahore", start:"2026-01", end:null,
